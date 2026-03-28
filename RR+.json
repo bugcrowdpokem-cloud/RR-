@@ -1,0 +1,18 @@
+{
+   "platformAccountSubscribedPlayerId" : null,
+   "subscription" : {
+      "createdAt" : "2024-02-11T23:26:15.0086527Z",
+      "event" : null,
+      "expirationDate" : "9999-12-31T12:59:59Z",
+      "isAutoRenewing" : true,
+      "level" : 0,
+      "modifiedAt" : "2026-01-11T01:07:43.9116164Z",
+      "period" : 0,
+      "platformId" : "2586367234354623878",
+      "platformPurchaseId" : null,
+      "platformType" : 2,
+      "recNetPlayerId" : 651271076,
+      "subscriptionId" : 506461,
+      "type" : 0
+   }
+}
